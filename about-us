@@ -1,0 +1,20 @@
+ <section id="about-us">
+           
+            <div class="aboutimage">
+                <img class="about-img" src="Images/Rectangle 396.jpg" alt="First layer"  height="auto">
+            </div>
+             <div class="relative">
+            <img class="relative2" src="Images/Rectangle 397.jpg" alt="Secondimg"  height="auto">
+            </div>
+            <div class="aboutus">
+                <h5 class="first-heading">About US</h5>
+                <p class="first-heading">Redefining the future of digital Banking</p>
+                <p class="first-heading">We're a team of financial expert and technology innovators dedicate to <br>
+                     helping individual and busimesses make smarter financial decisions</p>
+           <h5 class="first-heading">Trusted by thousasnds of customers and business worldwide</h5>
+           <p class="first-heading">With transparency, security and growth at the heart of what we can do, we
+             <br>provide reliabke loan and personalized guidance to help you manage, <br>
+             invest and achieve financial freedom with confidence  </p>
+                    </div>
+
+         </section>
